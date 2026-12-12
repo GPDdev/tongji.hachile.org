@@ -1,0 +1,87 @@
+<!doctype html>
+<html data-edition="ko" lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="퉁지의 학교 내비게이션 : 연구, 삶과 공동체의 입구, 개인 정보 보호를위한 퉁지 계정 코드.">
+  <meta name="theme-color" content="#12628a">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https://tongji-api.hachile.org; base-uri 'none'; form-action https://www.bing.com; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://tongji.hachile.org/ko/">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/config.js" defer></script>
+  <script src="/app.js" defer></script>
+  <title>Tangji 항법. 퉁지 생활</title>
+<!--languages:start--><link rel="alternate" hreflang="zh-Hans" href="https://tongji.hachile.org/">
+<link rel="alternate" hreflang="zh-Hant" href="https://tongji.hachile.org/fz/">
+<link rel="alternate" hreflang="en" href="https://tongji.hachile.org/en/">
+<link rel="alternate" hreflang="ja" href="https://tongji.hachile.org/ja/">
+<link rel="alternate" hreflang="ko" href="https://tongji.hachile.org/ko/">
+<link rel="alternate" hreflang="de" href="https://tongji.hachile.org/de/">
+<link rel="alternate" hreflang="fr" href="https://tongji.hachile.org/fr/">
+<link rel="alternate" hreflang="it" href="https://tongji.hachile.org/it/"><script defer src="/languages/ko.js"></script><link rel="stylesheet" href="/languages/campus.css"><script defer src="/languages/campus.js"></script><!--languages:end--></head>
+<body><!--languages:start--><div class="campus-language-bar" translate="no"><small>기계 번역 포함 <a id="source-edition" href="/">원문 보기</a></small><a href="/ko/terms.html">이용약관 및 개인정보 처리 안내</a><select id="campus-language" aria-label="언어"><option value="zh" lang="zh-Hans">简体中文</option><option value="fz" lang="zh-Hant">繁體中文</option><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option><option value="ko" lang="ko" selected>한국어</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="it" lang="it">Italiano</option></select></div><!--languages:end-->
+  <a class="skip-link" href="#main">으로 이동</a>
+  <header class="header"><div class="header-inner">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">T</span><span>Tongji 탐색<small>TONGJI LIFE</small></span></a>
+    <form class="search" action="https://www.bing.com/search" method="get" role="search"><label class="sr-only" for="search">검색 네트워크</label><input id="search" name="q" type="search" placeholder="아래 캠퍼스 사이트로 네트워크 검색, 또는 화면을..." required><button type="submit">Bing 검색</button></form>
+
+  </div></header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy"><p class="eyebrow">- 우리는 같은 측에 있습니다. - 학교생활, 여기에서.</p><h1 id="hero-title">여러분의, 통지<br><span>인터넷 홈페이지</span></h1><p>학습의 항목, 비즈니스, 생활 및 커뮤니티를 함께 넣어.<br>웹 사이트 및 캠퍼스에 대한 더 많은 시간을 검색하는.</p><div class="hero-links"><a href="#directory">캠퍼스 위치</a><a href="#identity">Tongji 계정 인증</a></div></div>
+      <div class="hero-letter" aria-hidden="true">TJ<span>EST. 1907</span></div>
+    </section>
+    <section id="identity" class="identity" aria-labelledby="identity-title">
+      <div class="identity-intro"><p class="eyebrow">IDENTITY / 계정 인증서</p><h2 id="identity-title">Tongji 계정 번호가 있는 증명,<br>이름이나 학교 번호가 게시되어야 합니다.</h2><p>인증된 학교 ID가 완료되면 인증서 코드가 발급됩니다. 확인해야 할 사람에 손을 잡고 다른 파티는 여기를 확인할 수 있습니다.</p><span class="status" id="auth-status">인증은 열리지 않으며, 학교를 기다리는 것은 액세스 권한을 위해 승인됩니다.</span><p class="fine-print">이 독립적 인 커뮤니티 도구입니다. 인증서 코드는 Tongji 계정의 한 인증이 완료되었으므로 학교에서 발행 된 학교 인증서가 아니라 계정을 제시하는 사람이 사람인지 보증하지 않습니다.</p></div>
+      <div class="identity-actions">
+        <form id="generate-form"><h3>01 / 인증서 코드 생성</h3><p>10 분 유효한, 일단 확인되고 더 긴 유효하지 않는 한. 비밀번호는 공식 학교 로그인 페이지에서만 입력됩니다.</p><label class="consent"><input id="consent" type="checkbox" required disabled><span>인증 범위와 공유할 수 있는 계정 인증의 한-오프 인증서를 생성하는 것에 동의합니다.</span></label><button id="generate" class="primary" type="submit" disabled>통지의 식별</button></form>
+        <div id="proof-panel" class="proof-panel" hidden><h3>내 인증 코드</h3><output id="proof-code"></output><p id="proof-expiry"></p><button id="copy-proof" type="button">코드 복사</button><button id="forget-proof" class="quiet" type="button">명확한 페이지 증명서 수</button><p class="fine-print">현재 페이지 메모리에서만 저장하고, 상쾌하고 다시 표시하지 않습니다. 그것을 확인한 파티에 공유하고, 그것을 공개하지 않습니다.</p></div>
+        <form id="verify-form"><h3>02 / 인증 코드</h3><label class="sr-only" for="verify-code">一次性证明码</label><div class="verify-row"><input id="verify-code" name="code" placeholder="TJ-…" autocomplete="off" spellcheck="false" maxlength="25" pattern="TJ-[A-Za-z0-9_-]{22}" required disabled><button id="verify" type="submit" disabled>의 특징</button></div><p class="fine-print">코드를 확인하려면 클릭하십시오. 결과는 계정 인증 상태와 시간 만입니다.</p></form>
+        <p id="result" class="result" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+    <section id="directory" aria-labelledby="directory-title"><div class="directory-heading"><div><p class="eyebrow">DIRECTORY / 캠퍼스 사이트</p><h2 id="directory-title">자주 묻는 질문</h2></div><label class="filter"><span>필터 위치</span><input id="filter" type="search" placeholder="교육, 이메일, 정보" autocomplete="off"></label></div>
+      <p id="filter-result" class="sr-only" role="status"></p>
+      <div class="directory-columns">
+        <div class="column">
+          <section class="block"><h3>일반 서비스 <small>EVERYDAY</small></h3><div class="link-grid">
+            <a href="https://all.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▦</span><strong>그것은 모든 온라인입니다</strong><small>마스터 및 학생 서비스 포털</small></a>
+            <a href="https://1.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▤</span><strong>교육 관리 시스템</strong><small>선택, 일정 및 성과</small></a>
+            <a href="https://canvas.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◉</span><strong>Canvas</strong><small>코스 및 온라인 학습</small></a>
+            <a href="https://mail.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">✉</span><strong>퉁지 우송 박스</strong><small>학교 이메일</small></a>
+            <a href="https://www.lib.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▥</span><strong>학회소개</strong><small>문서 및 도서관 쿼리</small></a>
+            <a href="https://www.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">⌂</span><strong>Tongji의 네트워크</strong><small>학교 정보 및 발표</small></a>
+          </div></section>
+          <section class="block"><h3>학습 및 연구 <small>ACADEMIC</small></h3><div class="link-grid">
+            <a href="https://bksy.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◇</span><strong>학부 과정</strong><small>학부 교육 조언</small></a>
+            <a href="https://gs.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◈</span><strong>대학원</strong><small>대학원 교육</small></a>
+            <a href="https://github.com/GPDdev/GHCollege-Tongji-review-materials" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▧</span><strong>Guohao 리뷰</strong><small>GPDdev 저장소</small></a>
+            <a href="https://github.com/HSrockstar/Guohao_College_of_Tongji_University" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▣</span><strong>Guohao 데이터베이스</strong><small>HSrockstar 저장소</small></a>
+          </div></section>
+        </div>
+        <div class="column">
+          <section class="block"><h3>삶과 그 일 <small>CAMPUS</small></h3><div class="link-grid">
+            <a href="https://vpn.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◎</span><strong>VPN 캠퍼스</strong><small>캠퍼스 네트워크에 추가 학교 접근</small></a>
+            <a href="https://nic.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">⚙</span><strong>정보 기술 사무실</strong><small>네트워크 및 서비스 안내</small></a>
+            <a href="https://hello.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">✦</span><strong>새로운 네트워크</strong><small>새로운 Tongji 가이드</small></a>
+            <a href="https://www.tongji.edu.cn/cyfw2.htm" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">☷</span><strong>공식 서비스</strong><small>캠퍼스에 더 많은 입구</small></a>
+          </div></section>
+          <section class="block"><h3>커뮤니티 및 연결성 <small>COMMUNITY</small></h3><div class="link-grid">
+            <a href="https://www.tongji.icu/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">☕</span><strong>tongji.icu</strong><small>퉁지 커뮤니티</small></a>
+            <a href="https://f.yourtj.de/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">☏</span><strong>YourTJ</strong><small>Tongji 인간 공간</small></a>
+
+            <a href="https://ghc.hachile.org/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">✧</span><strong>Guohao 주제</strong><small>Guohao College 관련 사이트</small></a>
+          </div></section>
+        </div>
+        <div class="column">
+          <section class="block note"><h3>계정 번호 인증서에 관하여 <small>HOW IT WORKS</small></h3><ol><li><strong>학교 로그인</strong><p>역은 공식 정체성에 의해 허가됩니다.</p></li><li><strong>한 번의 인증서 코드를 얻기</strong><p>인증은 완료되고 임의 코드를 생성, 이름을 포함하지 않는 또는 학교 번호.</p></li><li><strong>확인해야 할 누군가와 공유하십시오</strong><p>다른 파티는 인증서 코드를 붙여 넣고 만료됩니다.</p></li></ol><a class="text-link" href="/ko/privacy.html">데이터 및 개인 정보 보호 정책</a></section>
+
+        </div>
+      </div><p id="no-results" hidden>경기가 발견되지 않았고 다른 키워드는 시도되었습니다.</p>
+    </section>
+    <footer><p>Toongji Navigation ..or 통지 사람들의 캠퍼스 생활에 대한 입구를 정리합니다. 일부 서비스는 학교 네트워크 또는 학교 계정 번호를 필요로합니다.</p><p>일괄 참조 <a href="https://github.com/SmartHypercube/ustclife">USTC 항해자</a>기여자들과 함께 Hypercube 감사. 비공식적인 개인 프로젝트를 위해 독립적으로 준비했습니다.</p><p><a href="https://github.com/GPDdev/tongji.hachile.org">소스 코드 및 피드백</a><a href="/ko/privacy.html">관련 기사</a><span>© 2026 GPDdev</span></p></footer>
+  </main>
+</body>
+</html>

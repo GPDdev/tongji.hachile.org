@@ -1,0 +1,16 @@
+<!doctype html>
+<html data-edition="fz" lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>隱私說明 · 同濟導航</title><link rel="icon" href="/icon.svg"><link rel="stylesheet" href="/style.css"><!--languages:start--><link rel="alternate" hreflang="zh-Hans" href="https://tongji.hachile.org/privacy.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://tongji.hachile.org/fz/privacy.html">
+<link rel="alternate" hreflang="en" href="https://tongji.hachile.org/en/privacy.html">
+<link rel="alternate" hreflang="ja" href="https://tongji.hachile.org/ja/privacy.html">
+<link rel="alternate" hreflang="ko" href="https://tongji.hachile.org/ko/privacy.html">
+<link rel="alternate" hreflang="de" href="https://tongji.hachile.org/de/privacy.html">
+<link rel="alternate" hreflang="fr" href="https://tongji.hachile.org/fr/privacy.html">
+<link rel="alternate" hreflang="it" href="https://tongji.hachile.org/it/privacy.html"><script defer src="/languages/fz.js"></script><link rel="stylesheet" href="/languages/campus.css"><script defer src="/languages/campus.js"></script><!--languages:end--></head>
+<body><!--languages:start--><div class="campus-language-bar" translate="no"><a href="/fz/terms.html">使用條款與隱私說明</a><select id="campus-language" aria-label="語言"><option value="zh" lang="zh-Hans">简体中文</option><option value="fz" lang="zh-Hant" selected>繁體中文</option><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option><option value="ko" lang="ko">한국어</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="it" lang="it">Italiano</option></select></div><!--languages:end--><main class="wrap privacy"><a href="/fz/">返回同濟導航</a><p class="eyebrow">PRIVACY / 2026-10-10</p><h1>賬號證明與個人信息</h1>
+<p>同濟導航由 GPDdev 獨立維護，非同濟大學官方服務。當前賬號認證尚未開放，等待學校批准應用接入。以下說明適用於後續啓用的認證流程。</p>
+<h2>登錄在哪裏完成</h2><p>賬號和密碼僅在學校官方統一身份認證頁面輸入。本站不提供賬號密碼輸入框，不接收或保存密碼。請在登錄前檢查學校登錄頁面的域名。</p>
+<h2>處理哪些數據</h2><p>服務端暫時處理學校簽發的令牌，以驗證簽名、簽發者、應用、時間與本次認證請求是否匹配。令牌和其中的姓名、學號等信息不寫入本站數據庫，也不發送給覈驗者。</p><p>數據庫僅存儲隨機認證會話的哈希、nonce、PKCE 校驗值與有效期，以及一次性證明碼的 SHA-256 哈希、簽發時間和有效期。會話與證明碼最多有效 10 分鐘；過期後無法使用，每 10 分鐘定時清理，發起認證時也會清理過期數據。</p>
+<h2>證明碼代表什麼</h2><p>證明碼錶示有人完成了一次同濟賬號認證。它不判斷在讀狀態、院系或身份類別，不是官方學籍證明，也不能保證提交證明碼的人就是登錄者本人。覈驗結果僅包含認證通過與簽發、覈驗、失效時間。</p><p>碼可被任何持有者覈驗一次。請直接交給需要覈驗的人，不要公開發布。覈驗請求如果中途斷網，服務端仍可能已經消耗證明碼；遇到此情況請重新認證生成。</p>
+<h2>瀏覽器與基礎設施</h2><p>認證回調使用 Secure、HttpOnly、SameSite=Lax 的短期 Cookie。證明碼通過 URL fragment 返回，頁面立即移除地址欄中的碼，僅在頁面內存顯示，不寫入 localStorage，刷新後不再顯示。</p><p>網頁由 GitHub Pages 託管，認證接口部署後由 Cloudflare Worker 和 D1 提供。限流時會暫時處理來源 IP 的哈希，本站不將它寫入數據庫。本站不添加訪問統計，不記錄認證請求內容；基礎設施與學校服務可能按其各自政策處理網絡日誌與備份，本站無法控制其保留期限。</p>
+<h2>如何聯繫維護者</h2><p>代碼與問題反饋：<a href="https://github.com/GPDdev/tongji.hachile.org/issues">GitHub Issues</a>；涉及個人信息請聯繫 <a href="mailto:hejiale.ai@outlook.com">GPDdev</a>。反饋時請勿附上密碼、令牌或尚未使用的證明碼。</p></main></body></html>

@@ -1,0 +1,87 @@
+<!doctype html>
+<html data-edition="fz" lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="同濟人的校園導航：學習、生活與社區入口，以及保護個人信息的同濟賬號證明碼。">
+  <meta name="theme-color" content="#12628a">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https://tongji-api.hachile.org; base-uri 'none'; form-action https://www.bing.com; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://tongji.hachile.org/fz/">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/config.js" defer></script>
+  <script src="/app.js" defer></script>
+  <title>同濟導航 · Tongji Life</title>
+<!--languages:start--><link rel="alternate" hreflang="zh-Hans" href="https://tongji.hachile.org/">
+<link rel="alternate" hreflang="zh-Hant" href="https://tongji.hachile.org/fz/">
+<link rel="alternate" hreflang="en" href="https://tongji.hachile.org/en/">
+<link rel="alternate" hreflang="ja" href="https://tongji.hachile.org/ja/">
+<link rel="alternate" hreflang="ko" href="https://tongji.hachile.org/ko/">
+<link rel="alternate" hreflang="de" href="https://tongji.hachile.org/de/">
+<link rel="alternate" hreflang="fr" href="https://tongji.hachile.org/fr/">
+<link rel="alternate" hreflang="it" href="https://tongji.hachile.org/it/"><script defer src="/languages/fz.js"></script><link rel="stylesheet" href="/languages/campus.css"><script defer src="/languages/campus.js"></script><!--languages:end--></head>
+<body><!--languages:start--><div class="campus-language-bar" translate="no"><a href="/fz/terms.html">使用條款與隱私說明</a><select id="campus-language" aria-label="語言"><option value="zh" lang="zh-Hans">简体中文</option><option value="fz" lang="zh-Hant" selected>繁體中文</option><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option><option value="ko" lang="ko">한국어</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="it" lang="it">Italiano</option></select></div><!--languages:end-->
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="header"><div class="header-inner">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">T</span><span>同濟導航<small>TONGJI LIFE</small></span></a>
+    <form class="search" action="https://www.bing.com/search" method="get" role="search"><label class="sr-only" for="search">搜索網絡</label><input id="search" name="q" type="search" placeholder="搜索網絡，或下方篩選校園站點…" required><button type="submit">Bing 搜索</button></form>
+
+  </div></header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy"><p class="eyebrow">同舟共濟 · 校園生活，從這裏出發</p><h1 id="hero-title">你的同濟<br><span>互聯網首頁。</span></h1><p>把學習、辦事、生活和社區入口放在一起。<br>少找一個網址，多留一點時間給校園。</p><div class="hero-links"><a href="#directory">瀏覽校園站點</a><a href="#identity">同濟賬號認證</a></div></div>
+      <div class="hero-letter" aria-hidden="true">TJ<span>EST. 1907</span></div>
+    </section>
+    <section id="identity" class="identity" aria-labelledby="identity-title">
+      <div class="identity-intro"><p class="eyebrow">IDENTITY / 賬號證明</p><h2 id="identity-title">證明你有同濟賬號，<br>無需公開姓名和學號。</h2><p>完成學校統一身份認證後獲得一次性證明碼。將它交給需要覈驗的人，由對方在這裏查詢。</p><span class="status" id="auth-status">認證尚未開放 · 等待學校應用接入批准</span><p class="fine-print">這是獨立社區工具。證明碼僅說明一次同濟賬號認證已經完成，不是學校簽發的學籍證明，也不能保證出示者就是賬號本人。</p></div>
+      <div class="identity-actions">
+        <form id="generate-form"><h3>01 / 生成證明碼</h3><p>10 分鐘有效，覈驗一次後失效。密碼僅在學校官方登錄頁面輸入。</p><label class="consent"><input id="consent" type="checkbox" required disabled><span>我理解證明範圍，同意生成可分享的一次性賬號認證證明。</span></label><button id="generate" class="primary" type="submit" disabled>通過同濟統一身份認證</button></form>
+        <div id="proof-panel" class="proof-panel" hidden><h3>你的證明碼</h3><output id="proof-code"></output><p id="proof-expiry"></p><button id="copy-proof" type="button">複製證明碼</button><button id="forget-proof" class="quiet" type="button">清除本頁證明碼</button><p class="fine-print">僅保存在當前頁面內存中，刷新後不再顯示。分享給覈驗方即可，勿公開發布。</p></div>
+        <form id="verify-form"><h3>02 / 覈驗證明碼</h3><label class="sr-only" for="verify-code">一次性證明碼</label><div class="verify-row"><input id="verify-code" name="code" placeholder="TJ-…" autocomplete="off" spellcheck="false" maxlength="25" pattern="TJ-[A-Za-z0-9_-]{22}" required disabled><button id="verify" type="submit" disabled>覈驗</button></div><p class="fine-print">點擊覈驗即消耗該碼。結果只顯示賬號認證狀態和時間。</p></form>
+        <p id="result" class="result" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+    <section id="directory" aria-labelledby="directory-title"><div class="directory-heading"><div><p class="eyebrow">DIRECTORY / 校園站點</p><h2 id="directory-title">常用入口</h2></div><label class="filter"><span>篩選站點</span><input id="filter" type="search" placeholder="教務、郵箱、資料…" autocomplete="off"></label></div>
+      <p id="filter-result" class="sr-only" role="status"></p>
+      <div class="directory-columns">
+        <div class="column">
+          <section class="block"><h3>常用服務 <small>EVERYDAY</small></h3><div class="link-grid">
+            <a href="https://all.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▦</span><strong>一網通辦</strong><small>師生服務總入口</small></a>
+            <a href="https://1.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▤</span><strong>教學管理系統</strong><small>選課、課表與成績</small></a>
+            <a href="https://canvas.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◉</span><strong>Canvas</strong><small>課程與在線學習</small></a>
+            <a href="https://mail.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">✉</span><strong>同濟郵箱</strong><small>校園電子郵件</small></a>
+            <a href="https://www.lib.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▥</span><strong>圖書館</strong><small>文獻與館藏查詢</small></a>
+            <a href="https://www.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">⌂</span><strong>同濟官網</strong><small>學校資訊與通知</small></a>
+          </div></section>
+          <section class="block"><h3>學習與研究 <small>ACADEMIC</small></h3><div class="link-grid">
+            <a href="https://bksy.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◇</span><strong>本科生院</strong><small>本科教學通知</small></a>
+            <a href="https://gs.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◈</span><strong>研究生院</strong><small>研究生教育資訊</small></a>
+            <a href="https://github.com/GPDdev/GHCollege-Tongji-review-materials" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▧</span><strong>國豪複習資料</strong><small>GPDdev 資料倉庫</small></a>
+            <a href="https://github.com/HSrockstar/Guohao_College_of_Tongji_University" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▣</span><strong>國豪資料庫</strong><small>HSrockstar 資料倉庫</small></a>
+          </div></section>
+        </div>
+        <div class="column">
+          <section class="block"><h3>生活與辦事 <small>CAMPUS</small></h3><div class="link-grid">
+            <a href="https://vpn.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◎</span><strong>校園 VPN</strong><small>校外訪問校園網</small></a>
+            <a href="https://nic.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">⚙</span><strong>信息化辦公室</strong><small>網絡與服務指南</small></a>
+            <a href="https://hello.tongji.edu.cn/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">✦</span><strong>迎新網</strong><small>新同濟人的指南</small></a>
+            <a href="https://www.tongji.edu.cn/cyfw2.htm" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">☷</span><strong>官方常用服務</strong><small>更多校園入口</small></a>
+          </div></section>
+          <section class="block"><h3>社區與連接 <small>COMMUNITY</small></h3><div class="link-grid">
+            <a href="https://www.tongji.icu/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">☕</span><strong>tongji.icu</strong><small>同濟社區</small></a>
+            <a href="https://f.yourtj.de/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">☏</span><strong>YourTJ</strong><small>同濟人的交流空間</small></a>
+
+            <a href="https://ghc.hachile.org/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">✧</span><strong>國豪專題</strong><small>國豪書院相關站點</small></a>
+          </div></section>
+        </div>
+        <div class="column">
+          <section class="block note"><h3>關於賬號證明 <small>HOW IT WORKS</small></h3><ol><li><strong>跳轉學校登錄</strong><p>獲批後通過官方統一身份認證授權本站。</p></li><li><strong>取得一次性證明碼</strong><p>認證完成後生成隨機碼，不包含姓名或學號。</p></li><li><strong>分享給需要覈驗的人</strong><p>對方粘貼證明碼覈驗，覈驗後即失效。</p></li></ol><a class="text-link" href="/fz/privacy.html">數據與隱私說明</a></section>
+
+        </div>
+      </div><p id="no-results" hidden>沒有找到匹配的站點，試試其他關鍵詞。</p>
+    </section>
+    <footer><p>同濟導航 · 爲同濟人的校園生活整理入口。部分服務需要校園網或學校賬號。</p><p>佈局參考 <a href="https://github.com/SmartHypercube/ustclife">USTC 導航</a>，感謝 Hypercube 與貢獻者。本站獨立編寫，爲非官方個人項目。</p><p><a href="https://github.com/GPDdev/tongji.hachile.org">源碼與反饋</a><a href="/fz/privacy.html">隱私說明</a><span>© 2026 GPDdev</span></p></footer>
+  </main>
+</body>
+</html>

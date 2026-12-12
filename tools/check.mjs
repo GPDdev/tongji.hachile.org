@@ -3,9 +3,12 @@ import { resolve } from 'node:path';
 import assert from 'node:assert/strict';
 const root = resolve(import.meta.dirname, '..');
 const publicDir = resolve(root, 'public');
-for (const filename of readdirSync(publicDir).filter((name) => name.endsWith('.html'))) {
+for (const filename of [...readdirSync(publicDir).filter((name) => name.endsWith('.html')), ...['fz','en','ja','ko','de','fr','it'].flatMap(code => [code+'/index.html',code+'/terms.html'])]) {
   const html = readFileSync(resolve(publicDir, filename), 'utf8');
-  assert.match(html, /<html lang="zh-CN">/);
+  const lang = filename.includes('/') ? filename.split('/')[0] : 'zh';
+  const tag = ({zh:'zh-Hans',fz:'zh-Hant'})[lang] || lang;
+  assert.ok(html.includes('lang="' + tag + '"') || (lang === 'zh' && html.includes('lang="zh-CN"')), filename);
+  if (filename.endsWith('index.html') || filename.endsWith('terms.html')) assert.ok(html.includes('id="campus-language"'));
   assert.match(html, /name="viewport"/);
   const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map((match) => match[1]);
   assert.equal(new Set(ids).size, ids.length, filename + ': duplicate ids');

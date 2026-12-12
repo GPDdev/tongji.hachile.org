@@ -1,0 +1,14 @@
+.campus-language-bar{position:relative;display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:.35rem 1rem;box-sizing:border-box;width:100%;max-width:100%;padding:.42rem clamp(.85rem,4vw,4rem);background:#f0f4f8;color:#233c52;font:500 14px/1.45 system-ui,sans-serif;letter-spacing:normal;text-transform:none;border-bottom:1px solid #ccd7e0;overflow-wrap:anywhere}
+.campus-language-bar a{color:inherit;text-underline-offset:3px;text-decoration:underline}
+.campus-language-bar select{width:auto;max-width:100%;display:inline-block;appearance:auto;color:inherit;background:#fff;border:1px solid #8396a7;min-height:34px;padding:4px 9px;border-radius:6px;font:inherit;letter-spacing:normal;cursor:pointer}
+.campus-language-bar :focus-visible,.notice-copy a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.campus-language-bar small{font:inherit;flex:1 1 15rem}
+.notice-page{margin:0;min-height:100vh;color:#182937;background:#fff;font:1.05rem/1.8 system-ui,sans-serif}
+.notice-copy{max-width:44rem;margin:clamp(1rem,6vw,5rem) auto;padding:1rem 5%;overflow-wrap:anywhere}
+.notice-copy h1{font-size:clamp(1.55rem,4vw,2.6rem);line-height:1.22}
+.notice-copy a{color:#144c77;text-underline-offset:4px}
+html[data-edition] :is(h1,h2,h3,h4,p,button,a,label,summary,th,td,option){overflow-wrap:anywhere;hyphens:auto}
+html[data-edition]:not([data-edition="zh"]) :is(.masthead,.mast,.site-header,footer) :is(nav,a,button,.wrap,.header-inner,.navigation,.footer-inner){white-space:normal;flex-wrap:wrap;min-width:0;height:auto;line-height:1.45}
+html[data-edition]:not([data-edition="zh"]) :is(button,select){max-width:100%;white-space:normal;line-height:1.35}
+@media(max-width:650px){.campus-language-bar{font-size:13px;gap:.35rem .65rem;justify-content:space-between}.campus-language-bar small{order:3;flex-basis:100%}html[data-edition]:not([data-edition="zh"]) h1{font-size:clamp(1.6rem,7vw,2.35rem);line-height:1.14;letter-spacing:-.02em}}
+@media(prefers-color-scheme:dark){.campus-language-bar{color:#e5effa;background:#182632;border-color:#415364}.campus-language-bar select{background:#253947}.notice-page{color:#e5effa;background:#101a23}.notice-copy a{color:#9ed9ff}}
